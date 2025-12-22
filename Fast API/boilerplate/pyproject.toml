@@ -1,0 +1,21 @@
+[project]
+name = "fastapi-service"
+version = "0.1.0"
+description = "FastAPI service boilerplate"
+requires-python = ">=3.10"
+
+[project.dependencies]
+fastapi = "*"
+uvicorn = "[standard]"
+pydantic-settings = "*"
+sqlalchemy = "*"
+passlib = "*"
+
+[tool.black]
+line-length = 88
+
+[tool.isort]
+profile = "black"
+
+[tool.pytest.ini_options]
+pythonpath = [".", "./app"]
