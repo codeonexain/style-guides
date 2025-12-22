@@ -1,9 +1,11 @@
 # Style Guides & Boilerplates
 
-This repository contains opinionated style guides and ready‑to‑use boilerplate projects for multiple stacks. Each stack has:
+This repository collects opinionated style guides and production‑ready boilerplate projects for multiple stacks.
 
-- A style guide (`README.md`) describing conventions, folder structure, and best practices.
-- A boilerplate folder you can copy or scaffold from.
+Each stack provides:
+
+- A style guide (`README.md`) describing conventions, recommended folder structure, and best practices.
+- A boilerplate project that you can clone, copy, or use as a reference when structuring new services and applications.
 
 ## Available Stacks
 
@@ -37,12 +39,16 @@ This repository contains opinionated style guides and ready‑to‑use boilerpla
 	- Style guide: Shopify/README.md
 	- Boilerplate theme: Shopify/boilerplate/
 
+- **Spring Boot (Java)**
+	- Style guide: SpringBoot/README.md
+	- Boilerplate service: SpringBoot/boilerplate/
+
 > Folder names are capitalized to match the original repository layout.
 
 ## How to Use
 
-1. Pick a stack folder (for example, `Flutter` or `Nodejs`).
-2. Read the stack‑specific README to understand conventions and structure.
+1. Choose a stack folder (for example, `Flutter` or `Nodejs`).
+2. Read the stack‑specific README to understand conventions, architecture, and tooling.
 3. Copy the boilerplate folder into a new project or use it as a reference when structuring an existing codebase.
 
 ## Contribution Guide
