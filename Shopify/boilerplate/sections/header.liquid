@@ -1,0 +1,25 @@
+{% schema %}
+{
+  "name": "Header",
+  "settings": [
+    {
+      "type": "text",
+      "id": "announcement",
+      "label": "Announcement text",
+      "default": "Welcome to our store"
+    }
+  ]
+}
+{% endschema %}
+
+<header class="site-header">
+  <div class="site-header__inner">
+    <a class="site-header__logo" href="/">{{ shop.name }}</a>
+
+    {% if section.settings.announcement != blank %}
+      <p class="site-header__announcement">
+        {{ section.settings.announcement }}
+      </p>
+    {% endif %}
+  </div>
+</header>

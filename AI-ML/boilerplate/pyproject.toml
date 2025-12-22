@@ -1,0 +1,14 @@
+[project]
+name = "ai-ml-boilerplate"
+version = "0.1.0"
+description = "Minimal AI/ML training boilerplate"
+requires-python = ">=3.10"
+
+[project.dependencies]
+numpy = "*"
+pandas = "*"
+scikit-learn = "*"
+joblib = "*"
+
+[tool.pytest.ini_options]
+pythonpath = [".", "./src"]
