@@ -73,15 +73,6 @@ Each stack provides:
 		- Frontend: PERN/frontend/ (src/, public/, package.json, tsconfig.json, vite.config.ts)
 
 
--- **Objective-C**
-	- Style guide: ObjectiveC/README.md
-
-- **JavaScript**
-	- General: javascript/README.md
-	- Angular: javascript/angular/README.md
-	- AngularJS: javascript/angularjs/README.md
-	- ES5: javascript/ES5/README.md
-	- React: javascript/React/README.md
 
 > Folder names and structure match the repository layout. See each stack's README for details, best practices, and example code.
 
