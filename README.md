@@ -43,6 +43,10 @@ Each stack provides:
 	- Style guide: SpringBoot/README.md
 	- Boilerplate service: SpringBoot/boilerplate/
 
+- **AI / ML (Python)**
+	- Style guide: AI-ML/README.md
+	- Boilerplate project: AI-ML/boilerplate/
+
 > Folder names are capitalized to match the original repository layout.
 
 ## How to Use
